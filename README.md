@@ -1,4 +1,4 @@
-# Password Generator (OOP)
+# Password Generator
 
 Simple CLI password generator built with Python.
 
